@@ -191,4 +191,4 @@ For step-by-step operational procedures (register, build, validate, deploy), use
 
 ## License
 
-GAF template repositories are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+Copyright 2025 Miguel Carrera. Licensed under the [Apache License 2.0](LICENSE).
