@@ -1,0 +1,15 @@
+Section,Field,Task Owner Input
+1. Identification,Task Name,"e.g., Automatic Inventory Restock Alerts"
+,Task Owner,[Name/Department]
+,Complexity Tier,[Simple / Mid-Complex / Complex]
+2. Purpose,Objective of the Task,"Why does this task exist? Describe the business goal (e.g., ""To prevent stockouts and maintain 98% product availability"")."
+3. The Source of Truth,Required Data Points,"List all specific data needed (e.g., SKU, Current Stock, Supplier Lead Time)"
+,USoT Location,"Where is the verified data stored? (e.g., ERP, ""Master Inventory"" Sheet)"
+,Verification Rules,"How does the AI know the data is current? (e.g., ""Must have been updated within 24hrs"")"
+4. Logic & Trigger,Automation Trigger,"What starts the task? (e.g., New Row in Sheet, 9:00 AM Daily, Email received)"
+,Step-by-Step Logic,"Detailed ""If-Then"" instructions for the AI to follow."
+,Hard Constraints,"What must the AI NEVER do? (e.g., ""Never contact a supplier directly"")"
+5. Output,Destination,"Where does the result go? (e.g., Slack Channel #inventory, Draft Email, Update Row 7)"
+,Output Format,Provide a template or example of how the final result should look.
+6. Error Handling,Failure Protocol,"What should the AI do if data is missing or logic fails? (e.g., ""Ping [Name] on Slack"")"
+7. Benchmarks,Success Criteria,"How do we audit this? (e.g., 0% hallucination rate, 10-minute processing time)"
