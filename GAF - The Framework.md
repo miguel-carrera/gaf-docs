@@ -48,6 +48,8 @@ The "Brain" is the **Control Plane** of the framework. It contains no execution 
 
   * **IN\_DEVELOPMENT**: Implementation in progress.
 
+  * **VALIDATED**: Phase 3 validation passed; ready to deploy.
+
   * **ACTIVE**: Deployed to production; live and in use.
 
   * **DEPRECATED**: Retired or superseded; used when removing a task from active use.
@@ -68,7 +70,7 @@ The "Hands" represent the **Data Plane**. This repository contains the functiona
 
 * **Environment Segregation:** A strict boundary between the **Test Environment** (sandbox builds/validation) and the **Production Environment** (live execution of "Active" tasks).
 
-* **The Deployment Bridge**: The standardized process for promoting a task from Test → Production. Graduation occurs only after a task passes the Phase 3: Validation gate, triggering a status update to **ACTIVE** in the Task Registry.
+* **The Deployment Bridge**: The standardized process for promoting a task from Test → Production. Graduation occurs only after a task passes the Phase 3: Validation gate and is marked **VALIDATED**, triggering a status update to **ACTIVE** in the Task Registry.
 
 * **Shared Utilities:** Common connectors and helper functions that allow the "Hands" to communicate with the "Brain" securely.
 
@@ -202,7 +204,7 @@ To ensure consistency and data integrity, every automation follows a mandatory t
   * Full schema alignment (verified against *Schemas*).  
   * Strict adherence to *Storage Registry* protocols.  
 * **Success Verification:** The automation is tested against the specific **Success Criteria** and **Failure Protocols** defined in Phase 1\.  
-* **Final Sign-off:** An automation is only "Deployment Ready" once the *Validation Checklist* is fully satisfied.
+* **Final Sign-off:** An automation is only "Deployment Ready" once the *Validation Checklist* is fully satisfied. Its status is then updated to **VALIDATED**.
 
 ## **The 4-Step Execution Protocol (GAF Standard)**
 
@@ -328,7 +330,7 @@ The Operational Workflow follows a complete five-step lifecycle:
 1. **Register:** Capture requirements and initialize as **DRAFT**.  
 2. **Automate:** Once **APPROVED**, transition to **IN\_DEVELOPMENT** using the **3-Phase Process**.  
 3. **Improve:** Update logic or data sources as retail needs evolve.  
-4. **Deploy:** Formally move the validated task to production and set to **ACTIVE.**  
+4. **Deploy:** Formally move the **VALIDATED** task to production and set to **ACTIVE.**  
 5. **Run:** Execute the automation task and log results.
 
 ## **1\. Register a Task (The Intake)**
@@ -344,7 +346,7 @@ For a registered task, the team (or AI) executes the development following the *
 
 * **The Procedure:** During Phase 2 (Build), the developer/AI must use the **4-Step Protocol** as the mandatory sequence for constructing the automation. This ensures that the logic is strictly mapped to the storage nodes, access methods, and entities declared in the manifest.  
 * **Objective:** To transition from a "Registered Task" to a functional "GAF-Compliant Automation" by grounding the script’s logic in the verified technical definitions of the framework.  
-* **Result**: The task status is updated to **IN\_DEVELOPMENT** during the build. Upon completion of Phase 2, the automation is ready for Phase 3 (Validation & Testing).
+* **Result**: The task status is updated to **IN\_DEVELOPMENT** during the build. Upon completion of Phase 2, the automation is ready for Phase 3 (Validation & Testing). Once it passes, the status is updated to **VALIDATED**.
 
 ## **3\. Improve an Automation (The Evolution)** 
 

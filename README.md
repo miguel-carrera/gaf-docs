@@ -98,7 +98,7 @@ Start with the repository [README](https://github.com/miguel-carrera/gaf-core-kn
    cd gaf-automations-library/Test/{task_id}
    node run.js --task <task-name> --period <mm-yyyy>
    ```
-5. **Deploy to Production** only after Phase 3 validation, from the core-knowledge root:
+5. **Deploy to Production** only after Phase 3 validation, once the task's status is `VALIDATED`, from the core-knowledge root:
    ```bash
    cd gaf-core-knowledge
    node scripts/deploy-task.js <task_id>
@@ -182,7 +182,7 @@ For step-by-step operational procedures (register, build, validate, deploy), use
 1. Register task          →  gaf-core-knowledge: register-task.js
 2. Phase 1 — Document     →  Test/{task_id}/ + Brain registry alignment
 3. Phase 2 — Implement    →  run.js + scripts/ in Test/{task_id}/
-4. Phase 3 — Validate     →  env-reference + schema checks + test runs
+4. Phase 3 — Validate     →  env-reference + schema checks + test runs, then status VALIDATED
 5. Deploy                 →  gaf-core-knowledge: deploy-task.js
 6. Run in Production      →  gaf-automations-library/Production/{task_id}/
 ```
