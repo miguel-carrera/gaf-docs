@@ -54,6 +54,8 @@ The "Brain" is the **Control Plane** of the framework. It contains no execution 
 
   * **DEPRECATED**: Retired or superseded; used when removing a task from active use.
 
+  The Status is about the version that is being worked on. A deployed task also has a **production record** with the version that is live, so an update in Test never hides what runs in Production.
+
 * **Environment Reference:** The credential mapping guide. It defines the required environment variables for each storage node, ensuring strict separation between Test and Production environments.
 
 * **System Instructions:** The foundational operating procedures and behavioral constraints that dictate how agents initialize, validate, and execute tasks..
