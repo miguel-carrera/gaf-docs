@@ -202,7 +202,7 @@ To ensure consistency and data integrity, every automation follows a mandatory t
 **Goal:** Ensure the automation is safe, compliant, and performs as expected before it touches production retail data.
 
 * **The Compliance Checklist:**  
-  * Zero hardcoded secrets (all sourced via *Env Reference*).  
+  * Zero hardcoded secrets (all sourced via *Env Reference*, or from a git-ignored config file when running locally).  
   * Full schema alignment (verified against *Schemas*).  
   * Strict adherence to *Storage Registry* protocols.  
 * **Success Verification:** The automation is tested against the specific **Success Criteria** and **Failure Protocols** defined in Phase 1\.  
@@ -317,7 +317,7 @@ Initialize the two-component system that separates "Knowledge" from "Execution."
   * Task Location: Individual location for each automation.  
   * Task Manifest: A declaration within each task location that identifies exactly which entities and storage nodes from the "Brain" that specific task is permitted to use.
 
-* **Build vs. Run**: When *building* an automation, use **core-knowledge** (Storage Map, Schemas, Data Dictionary, Env Reference) as the source of truth. At *run time*, the **automations library** must be able to **run any automation without needing core-knowledge**. Each task folder is self-contained; connection details come from environment variables. Folder names for both repositories are project-specific. 
+* **Build vs. Run**: When *building* an automation, use **core-knowledge** (Storage Map, Schemas, Data Dictionary, Env Reference) as the source of truth. At *run time*, the **automations library** must be able to **run any automation without needing core-knowledge**. Each task folder is self-contained; connection details come from environment variables, or from a git-ignored config file when running locally. Folder names for both repositories are project-specific. 
 
 ### **How They Work Together**
 

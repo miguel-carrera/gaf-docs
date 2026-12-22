@@ -40,7 +40,7 @@ GAF uses a **Brain vs. Hands** split:
         (bootstrap, validate, deploy) on top of Brain + Hands
 ```
 
-**Build time vs. run time:** When designing or implementing an automation, consult core-knowledge (storage map, schemas, env reference, templates). When executing an automation, only the automations library is required — connection details come from environment variables, not from Brain files.
+**Build time vs. run time:** When designing or implementing an automation, consult core-knowledge (storage map, schemas, env reference, templates). When executing an automation, only the automations library is required — connection details come from environment variables (or a git-ignored config file when running locally), not from Brain files.
 
 ---
 
